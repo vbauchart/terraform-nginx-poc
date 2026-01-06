@@ -1,0 +1,19 @@
+################################################################################
+# Exemple de configuration
+# Copier ce fichier vers terraform.tfvars et adapter les valeurs
+################################################################################
+
+# Serveur cible
+target_host = "192.168.1.100"
+ssh_port    = 22
+ssh_user    = "root"
+
+# Chemin vers votre clé SSH privée
+ssh_private_key_path = "~/.ssh/id_rsa"
+
+# Configuration Nginx
+nginx_worker_processes   = "auto"
+nginx_worker_connections = 2048
+
+# Server name (utiliser "_" pour catch-all, ou votre domaine)
+server_name = "_"
